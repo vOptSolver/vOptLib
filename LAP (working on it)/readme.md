@@ -18,4 +18,4 @@ The linear assigment problem with p linear objectives is defined as follow:
 
 + **with 3 objectives:**
 
-    - (soon)
+    - [10 instances used in our paper published in Discrete Optimization](3AP)   
